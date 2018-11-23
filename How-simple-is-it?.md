@@ -4,7 +4,7 @@
 With FluentMail
 
 ```python
-from fluentmail import SMTP, TLS
+from fluentmail.backends import SMTP, TLS
 
 client = SMTP('smtp.gmail.com', user='user', password='password', security=TLS)
 client.send(message)
@@ -26,9 +26,9 @@ client.sendmail('you@yourdomain.com', 'me@mydomain.com', '<RAW EMAIL MESSAGE>')
 With FluentMail
 
 ```python
-from fluentmail import EMailMessage
+from fluentmail import Message
 
-message = EMailMessage('FluentMail', 'Python SMTP client and Email for Humans',
+message = Message('FluentMail', 'Python SMTP client and Email for Humans',
                        from_address='you@yourdomain.com', to='me@mydomain.com')
 message.attach_file('./photos/our-great-time-together.png')
 ```
