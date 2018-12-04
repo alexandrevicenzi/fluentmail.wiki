@@ -28,8 +28,11 @@ With FluentMail
 ```python
 from fluentmail import Message
 
-message = Message('FluentMail', 'Python SMTP client and Email for Humans',
-                       from_address='you@yourdomain.com', to='me@mydomain.com')
+message = Message(
+    'FluentMail', 'Python SMTP client and Email for Humans',
+    from_address='you@yourdomain.com',
+    to='me@mydomain.com',
+)
 message.attach_file('./photos/our-great-time-together.png')
 ```
 
